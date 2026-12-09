@@ -21,5 +21,6 @@ License v3.0** (AGPL-3.0). Полный текст — в файле [LICENSE](L
 
 © 2026 Все права защищены. Авторство исходного кода — Дмитрий (ExtraMozg).
 
-extramozg.com
+https://extramozg.com/
+
 https://www.twitch.tv/extramozg
