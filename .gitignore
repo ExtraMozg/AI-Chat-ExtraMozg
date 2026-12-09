@@ -1,21 +1,31 @@
-# the composer package lock file and install directory
-# Commit your application's lock file http://getcomposer.org/doc/01-basic-usage.md#composer-lock-the-lock-file
-# You may choose to ignore a library lock file http://getcomposer.org/doc/02-libraries.md#lock-file
-# /composer.lock
-/fuel/vendor
+# Зависимости
+/vendor
+/node_modules
 
-# the fuelphp document
-/docs/
+# Кэш и логи
+/var/cache
+/var/log
+/logs
+*.log
 
-# you may install these packages with `oil package`.
-# http://fuelphp.com/docs/packages/oil/package.html
-# /fuel/packages/auth/
-# /fuel/packages/email/
-# /fuel/packages/oil/
-# /fuel/packages/orm/
-# /fuel/packages/parser/
+# Секреты и локальные конфиги
+.env
+.env.local
+config/local.php
+*.key
+*.pem
 
-# dynamically generated files
-/fuel/app/logs/*/*/*
-/fuel/app/cache/*/*
-/fuel/app/config/crypt.php
+# Системные файлы ОС
+.DS_Store
+Thumbs.db
+
+# Временные файлы редакторов
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Артефакты сборки (если позже добавите)
+/dist
+/build
